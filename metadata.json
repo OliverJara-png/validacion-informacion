@@ -1,0 +1,5 @@
+{
+  "name": "Validación de Información Demo",
+  "description": "Formulario funcional con validación completa: FrontEnd (HTML5 + JS), BackEnd (Express) y verificación humana (Honeypot + Captcha).",
+  "requestFramePermissions": []
+}

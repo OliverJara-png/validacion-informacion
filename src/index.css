@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Arial;
+}
+body {
+  background: #f6f7fb;
+  margin: 0;
+  padding: 24px;
+}
+.card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+label {
+  display: block;
+  margin: 12px 0;
+}
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccd;
+  border-radius: 10px;
+}
+button {
+  margin-top: 14px;
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: #1a73e8;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.error {
+  display: block;
+  color: #b00020;
+  min-height: 18px;
+}
+.muted {
+  color: #667;
+  font-size: 0.95rem;
+}
+.checkbox {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.checkbox input {
+  width: auto;
+}
+.status {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #f1f3f9;
+}
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+}
+.captcha {
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px dashed #ccd;
+  border-radius: 12px;
+}
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.pill {
+  padding: 8px 10px;
+  background: #eef3ff;
+  border-radius: 999px;
+}
